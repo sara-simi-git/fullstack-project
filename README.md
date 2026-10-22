@@ -82,8 +82,6 @@ components/        # layout, header, home
 | PUT | `/api/baskets/delGame` | Remove a game from the basket | JWT |
 | DELETE | `/api/baskets/:id` | Delete a basket | JWT† |
 
-† Currently restricted in the client UI; server-side role and ownership checks are on the [roadmap](#roadmap).
-
 ## Getting Started
 
 ### Prerequisites
